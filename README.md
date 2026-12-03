@@ -63,13 +63,6 @@ flowchart LR
   end
 ```
 
-<details>
-<summary>팀 전체 토폴로지 (ACL 시험용 저장본)</summary>
-
-![전체 토폴로지](images/02-topology-overview.png)
-
-</details>
-
 ## 3. 주소 설계
 
 ### 3.1 장비 간 링크

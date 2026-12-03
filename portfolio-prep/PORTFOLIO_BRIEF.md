@@ -22,7 +22,7 @@
 
 | 담당 | 맡은 작업 | 검증 결과 | 보고서 근거 자료 (저장소 이미지) |
 |---|---|---|---|
-| 송우진 | 전체 토폴로지, G·D 통신 테스트, ACL 설정 확인 | G → C-S 통신 성공 / D → F 차단 | 전체 토폴로지 `images/02-topology-overview.png`, ping 성공 `06-ping-G-to-CS-ok.png`, ping 차단 `07-ping-D-to-F-blocked.png`, ACL 설정 `05-acl-110.png` |
+| 송우진 | 전체 토폴로지, G·D 통신 테스트, ACL 설정 확인 | G → C-S 통신 성공 / D → F 차단 | 전체 토폴로지(제출 보고서 그림 1), ping 성공 `06-ping-G-to-CS-ok.png`, ping 차단 `07-ping-D-to-F-blocked.png`, ACL 설정 `05-acl-110.png` |
 | 변준혁 (본인) | HSRP 토폴로지, A1·A2 상태 확인 | A1 Active(105) / A2 Standby(100) / VIP 공유 | HSRP 토폴로지 `images/01-topology.png`, A1 `03-hsrp-A1-active.png`, A2 `04-hsrp-A2-standby.png` |
 | 하태형 | G의 WEB, A의 FTP 허용·차단 테스트 | WEB 차단 / 내부 FTP 허용 / 외부 FTP 차단 | WEB 차단 `08-web-G-to-CS-blocked.png`, 내부 FTP `09-ftp-internal-allowed.png`, 외부 FTP 차단 `10-ftp-external-blocked.png` |
 
